@@ -55,8 +55,7 @@
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Manipal University Jaipur" },
     "address": { "@type": "PostalAddress", "addressLocality": "Ahmedabad", "addressCountry": "IN" },
     "sameAs": [
-      "https://www.linkedin.com/in/dhruvarora2104",
-      "https://github.com/dhruvarora6670"
+      "https://www.linkedin.com/in/dhruvarora2104"
     ],
     "knowsAbout": ["Platform engineering", "Kubernetes", "Google Cloud", "GitOps", "Argo CD", "Python", "FastAPI", "Event-driven architecture"]
   }
@@ -116,12 +115,11 @@
         <div class="hero-copy">
           <p class="eyebrow">Platform &amp; Backend Engineer<span class="eyebrow-sep" aria-hidden="true"> · </span><span class="eyebrow-loc"><span class="sr-only">, </span>Ahmedabad, India</span></p>
           <h1 id="hero-title">I make systems work together that <span class="accent">weren’t designed&nbsp;to.</span></h1>
-          <p class="lede">Right now, that’s the internal developer platform at Techolution: built in four months, used by 150+ engineers, and the reason a deployment takes 15 minutes instead of days.</p>
+          <p class="lede">Right now, that’s the internal developer platform at Techolution: built in four months, used by 150 engineers, and the reason a deployment takes 15 minutes instead of days.</p>
           <div class="hero-actions">
             <a class="btn btn--primary" href="#systems">See the systems</a>
             <a class="btn btn--outline" href="assets/Dhruv_Arora_Resume.pdf" target="_blank" rel="noopener">Download résumé<span class="sr-only"> (PDF, opens in a new tab)</span></a>
             <span class="hero-links">
-              <a href="https://github.com/dhruvarora6670">GitHub</a>
               <a href="https://www.linkedin.com/in/dhruvarora2104">LinkedIn</a>
               <a href="mailto:dhruvmarora6670@gmail.com">Email</a>
             </span>
@@ -153,8 +151,8 @@
           <article class="card">
             <p class="pair"><span class="chip">GitHub</span><span class="pair-tail"><svg class="link-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-link"/></svg><span class="sr-only"> connected to </span><span class="chip">Cloud Build</span></span></p>
             <h3>CI past a 600-trigger ceiling</h3>
-            <p>Cloud Build caps triggers at 600, and our CI was trigger-based. I replaced it with a GitHub App → Pub/Sub → expander pipeline: ordered per-deployment queues and a 45-retry dead-letter queue.</p>
-            <p class="outcome">No trigger ceiling; durable, auditable delivery.</p>
+            <p>Cloud Build caps triggers at 600, and our CI was trigger-based. Now a GitHub App sends each push to Pub/Sub, a fan-out service queues one ordered message per deployment, and builds start through the API.</p>
+            <p class="outcome">No trigger ceiling; builds start within 2 seconds when no approval is needed.</p>
           </article>
 
           <article class="card">
@@ -168,7 +166,7 @@
             <p class="pair"><span class="chip">Slack &amp; Teams</span><span class="pair-tail"><svg class="link-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-link"/></svg><span class="sr-only"> connected to </span><span class="chip">Jira &amp; ServiceNow</span></span></p>
             <h3>Incident triage across chat and ticketing</h3>
             <p>A multi-tenant, event-driven service linking Slack and Teams to Jira and ServiceNow, with severity classification and escalation workflows, built on FastAPI, PostgreSQL and Pub/Sub.</p>
-            <p class="outcome">Load-tested at 5,000+ events per hour.</p>
+            <p class="outcome">Durable event processing with retries.</p>
           </article>
 
           <article class="card">
@@ -210,9 +208,10 @@
         <div class="roles">
           <article class="role">
             <div class="role-head">
-              <h3 class="role-title">AI Engineer, Platform Engineering · <span class="org">Techolution</span></h3>
+              <h3 class="role-title">Platform Engineering · <span class="org">Techolution</span></h3>
               <p class="role-meta"><time datetime="2024-10">Oct 2024</time> – Present · Hybrid</p>
             </div>
+            <p class="role-tech" style="margin-top:6px">AI Engineer <span style="white-space:nowrap">(Jun 2026 – Present)</span> · Associate AI Engineer <span style="white-space:nowrap">(Apr 2025 – May 2026)</span> · AI Intern <span style="white-space:nowrap">(Oct 2024 – Apr 2025)</span></p>
             <ul>
               <li>Co-architected the company’s internal developer platform (IDP) on GCP and Kubernetes; I own its FastAPI orchestration engine, approval and release state machine, and event-driven CI pipeline. Details in the <a href="#case-study">case study</a> below.</li>
               <li>Co-designed the split of the platform backend into three services (deployment orchestration, builds, and deployment management with environment administration), each scaled to fit its load.</li>
@@ -275,7 +274,7 @@
           </div>
           <div class="stack-row">
             <dt>Platform</dt>
-            <dd><ul class="chips"><li>Kubernetes</li><li>Helm</li><li>Argo CD</li><li>GitOps</li><li>KEDA</li><li>HPA</li><li>Kyverno</li><li>NGINX Ingress</li><li>Gateway API</li><li>Docker</li></ul></dd>
+            <dd><ul class="chips"><li>Kubernetes</li><li>Helm</li><li>Argo CD</li><li>GitOps</li><li>KEDA</li><li>HPA</li><li>Kyverno</li><li>Sealed Secrets</li><li>NGINX Ingress</li><li>GCE Ingress</li><li>Gateway API</li><li>Docker</li></ul></dd>
           </div>
           <div class="stack-row">
             <dt>Google Cloud</dt>
@@ -291,7 +290,7 @@
           </div>
           <div class="stack-row">
             <dt>Also</dt>
-            <dd><ul class="chips"><li>AWS S3</li><li>Amazon Textract</li><li>GitHub</li><li>Jira</li></ul></dd>
+            <dd><ul class="chips"><li>Linux</li><li>WireGuard</li><li>AWS S3</li><li>Amazon Textract</li><li>GitHub</li><li>Jira</li></ul></dd>
           </div>
         </dl>
       </div>
@@ -306,7 +305,7 @@
         <ul class="metrics">
           <li><span class="metric-value">150</span> <span class="metric-label">engineers across 10+ teams</span></li>
           <li><span class="metric-value">15 min</span> <span class="metric-label">average deploy, down from 2–3 days</span></li>
-          <li><span class="metric-value">1,000+</span> <span class="metric-label">deployments in 10+ months</span></li>
+          <li><span class="metric-value">1,000+</span> <span class="metric-label">distinct deployments in 10+ months</span></li>
           <li><span class="metric-value">15+</span> <span class="metric-label">environments, from dev to client</span></li>
         </ul>
 
@@ -343,6 +342,7 @@
               <li>Helm</li>
               <li>Argo CD</li>
               <li>Kyverno</li>
+              <li>Sealed Secrets</li>
               <li>GKE</li>
               <li>Cloud Run</li>
               <li>Cloud Tasks</li>
@@ -361,12 +361,12 @@
           <li class="capability">
             <p class="capability-area">CI</p>
             <h4>No trigger ceiling</h4>
-            <p>Cloud Build caps triggers at 600, and CI used to be trigger-based. Now a GitHub App publishes every push to Pub/Sub, and an expander routes it into ordered per-deployment queues, with a 45-retry dead-letter queue and approval gates driven by PR summaries.</p>
+            <p>Cloud Build caps triggers at 600, and CI used to be trigger-based. Now a GitHub App publishes every push to Pub/Sub, a fan-out service queues one ordered message per deployment, and builds start through the API, within 2 seconds when no approval is needed. Failed deliveries retry, then move to a dead-letter queue.</p>
           </li>
           <li class="capability">
             <p class="capability-area">Delivery</p>
             <h4>What’s in Git is what runs</h4>
-            <p>The platform generates each service’s Helm chart and versions it in GitHub. Argo CD syncs it to GKE and waits for pods to be ready, and Kyverno admission policies block out-of-band changes, so configuration doesn’t drift from Git.</p>
+            <p>The platform generates each service’s Helm chart and versions it in GitHub, with every deployment secret encrypted through Sealed Secrets. Argo CD syncs it to GKE and waits for pods to be ready, and Kyverno admission policies block out-of-band changes, so configuration doesn’t drift from Git.</p>
           </li>
           <li class="capability">
             <p class="capability-area">Scaling &amp; routing</p>
@@ -387,7 +387,7 @@
 
         <div class="my-part">
           <h3 class="case-label">My role</h3>
-          <p>I own the orchestration engine, the approval and release state machine and the event-driven CI pipeline. I also implemented the GitOps delivery, shipped the autoscaling and routing options, built the audit log, and co-designed the split into three services.</p>
+          <p>I own the orchestration engine, the approval and release state machine and the event-driven CI pipeline. I also implemented the GitOps delivery, shipped the autoscaling and routing options, designed the audit log, and co-designed the split into three services.</p>
         </div>
       </div>
     </section>
@@ -396,7 +396,7 @@
       <div class="container">
         <p class="eyebrow">Tech blog</p>
         <h2 class="section-title" id="blog-title">Notes from the gaps between systems</h2>
-        <p class="section-intro">Deep dives on the problems above, written for engineers who hit the same walls. The first posts are in progress.</p>
+        <p class="section-intro">Deep dives on the problems above, written for engineers who hit the same walls.</p>
 
         <!-- To publish a post: copy blog/post-template.html, then swap the "Coming soon" badge
              for a date and turn the title into a link. See README.md. -->
@@ -407,6 +407,7 @@
           <a class="post-link" href="blog/cloud-build-trigger-limit.html">Read the post<svg width="14" height="14" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
         </article>
 
+        <!-- Upcoming posts: show each row again once its post is live.
         <ul class="post-list">
           <li class="post-row">
             <p class="post-title">Understanding Kubernetes field resource ownership</p>
@@ -417,6 +418,7 @@
             <p class="post-tags"><span class="badge">Coming soon</span> MQTT · LLM agents</p>
           </li>
         </ul>
+        -->
       </div>
     </section>
   </main>
@@ -429,7 +431,6 @@
         <a href="mailto:dhruvmarora6670@gmail.com">dhruvmarora6670@gmail.com</a>
         <a href="tel:+919898333360">+91 98983-33360</a>
         <a href="https://www.linkedin.com/in/dhruvarora2104">LinkedIn</a>
-        <a href="https://github.com/dhruvarora6670">GitHub</a>
       </div>
       <p class="footer-copy">© <span data-year>2026</span> Dhruv Arora</p>
     </div>
